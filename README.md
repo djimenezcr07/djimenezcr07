@@ -30,10 +30,11 @@ Autenticación por roles, validaciones del servidor, protección antiforgery y p
 
 ## Proyectos de portafolio
 
-Aplicaciones locales que muestran cómo abordo problemas de análisis, automatización y desarrollo de software. Cada repositorio incluye instrucciones, capturas reales y sus limitaciones.
+Proyectos que muestran cómo abordo problemas de análisis, automatización y desarrollo de software. Cada repositorio documenta su alcance y sus limitaciones.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
+| [**GT7 Pitwall**](https://github.com/djimenezcr07/GT7-Pitwall) | Guía independiente de ajustes para Gran Turismo 7, con referencias por vehículo y circuito y asistente local opcional. | TypeScript · React · Python · FastAPI |
 | [**DataVision AI**](https://github.com/djimenezcr07/DataVision-AI) | Exploración y preparación de datos tabulares, consultas y detección de anomalías. | Python · Streamlit · DuckDB · scikit-learn |
 | [**FleetPredict AI**](https://github.com/djimenezcr07/FleetPredict-AI) | Gestión de vehículos, costos y alertas de mantenimiento, con una estimación experimental. | C# · ASP.NET Core · SQL Server · Python |
 | [**VisionInspect**](https://github.com/djimenezcr07/VisionInspect) | Inspección visual de piezas sintéticas con detección de regiones sospechosas. | C++ · OpenCV · Python · Flask |
@@ -43,7 +44,7 @@ Aplicaciones locales que muestran cómo abordo problemas de análisis, automatiz
 
 ## Tecnologías y herramientas
 - **Backend y datos:** C#, ASP.NET Core, Python, FastAPI, SQL Server, PostgreSQL y SQLite.
-- **Frontend:** HTML5, CSS3, JavaScript, React y Bootstrap.
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React y Bootstrap.
 - **Análisis y aprendizaje automático:** Python, scikit-learn, ML.NET y OpenCV.
 - **Calidad y entrega:** Git, xUnit, CI/CD, Azure DevOps Pipelines y Azure.
 - **Soporte y CMS:** gestión de incidencias, documentación técnica y WordPress.
