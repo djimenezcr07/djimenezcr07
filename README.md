@@ -1,13 +1,11 @@
-![Danny Jiménez Palma — Desarrollador de software](portada-danny.png)
+![Danny Jiménez Palma · Software y análisis de datos · C#, ASP.NET Core, SQL y Python](assets/portada-danny-v2.png)
 
-<div align="center">
-
-**C# · ASP.NET Core · SQL Server · Soporte de TI**  
-Heredia, Costa Rica
-
-[LinkedIn](https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/) · [Contacto](mailto:djimenezcr07@gmail.com)
-
-</div>
+<p align="center">
+  <a href="#proyectos-destacados"><strong>Proyectos</strong></a> ·
+  <a href="#experiencia">Experiencia</a> ·
+  <a href="https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/">LinkedIn</a> ·
+  <a href="mailto:djimenezcr07@gmail.com">Contacto</a>
+</p>
 
 Desarrollo aplicaciones web para inventario, pedidos y facturación con **C#, ASP.NET Core y SQL Server**. También trabajo en soporte de TI y construyo proyectos de análisis reproducible con **Python y SQL**.
 
@@ -15,13 +13,21 @@ Desarrollo aplicaciones web para inventario, pedidos y facturación con **C#, AS
 
 ### Distribuidora JJ
 
-Sistema web para gestionar inventario, pedidos, facturación, clientes y empleados, con tienda en línea y API REST. Incluye autenticación por roles, validaciones del servidor y pruebas con xUnit. **C# · ASP.NET Core MVC · SQL Server**
+
+`C#` · `ASP.NET Core MVC` · `SQL Server` · `xUnit`
+
+Sistema web para gestionar inventario, pedidos, facturación, clientes y empleados, con tienda en línea y API REST. Incluye autenticación por roles, validaciones del servidor y pruebas automatizadas.
 
 [Explorar Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ)
 
 ### Nexo Frío 2.0
 
-Simulación que compara formas de priorizar inspecciones de cadena de frío con un cupo diario fijo. Incluye un tablero que funciona sin conexión, un informe técnico en inglés con formato IEEE y 27 pruebas de Python verificadas en GitHub Actions. El caso y los datos son ficticios. **Python · SQLite · scikit-learn · JavaScript**
+
+`Python` · `SQLite` · `scikit-learn` · `JavaScript`
+
+Simulación que compara formas de priorizar inspecciones de cadena de frío con un cupo diario fijo. Incluye un tablero que funciona sin conexión, un informe técnico en inglés con formato IEEE y 27 pruebas de Python verificadas en GitHub Actions. El caso y los datos son ficticios.
+
+[![Captura del tablero de Nexo Frío con el escenario base simulado](assets/nexo-frio-tablero.png)](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html)
 
 [Repositorio](https://github.com/djimenezcr07/nexo-frio) · [Tablero para descargar](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html) · [Informe técnico](https://github.com/djimenezcr07/nexo-frio/blob/main/paper/nexo-frio.pdf) · [Pruebas](https://github.com/djimenezcr07/nexo-frio/actions)
 
@@ -34,7 +40,9 @@ Simulación que compara formas de priorizar inspecciones de cadena de frío con 
 
 ## Otros proyectos de portafolio
 
-Proyectos que muestran cómo abordo problemas de análisis, automatización y desarrollo de software. Cada repositorio documenta su alcance y sus limitaciones.
+<details>
+<summary>Ver los proyectos de análisis, automatización y software</summary>
+
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -45,6 +53,8 @@ Proyectos que muestran cómo abordo problemas de análisis, automatización y de
 | [**DocuMind AI**](https://github.com/djimenezcr07/DocuMind-AI) | Biblioteca documental con búsqueda semántica y evidencia recuperada. | React · ASP.NET Core · Python · PostgreSQL |
 | [**NetGuard AI**](https://github.com/djimenezcr07/NetGuard-AI) | Análisis defensivo de registros de red con reglas y anomalías explicables. | Python · FastAPI · SQLite · scikit-learn |
 | [**FinSense AI**](https://github.com/djimenezcr07/FinSense-AI) | Prototipo de análisis financiero y pronóstico de gastos con datos sintéticos; en desarrollo. | C# · ASP.NET Core · SQL Server · ML.NET |
+
+</details>
 
 ## Tecnologías y herramientas
 - **Backend y datos:** C#, ASP.NET Core, Python, FastAPI, SQL Server, PostgreSQL y SQLite.
