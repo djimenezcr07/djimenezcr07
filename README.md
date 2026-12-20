@@ -5,12 +5,25 @@
 **C# · ASP.NET Core · SQL Server · Soporte de TI**  
 Heredia, Costa Rica
 
-[LinkedIn](https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/) · [Contacto](mailto:djimenezcr07@gmail.com) · [Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ)
+[LinkedIn](https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/) · [Contacto](mailto:djimenezcr07@gmail.com)
 
 </div>
 
-## Software para procesos reales
-Desarrollo aplicaciones web empresariales con C#, ASP.NET Core MVC y SQL Server para inventario, pedidos, facturación y administración. Combino el desarrollo con soporte de TI, atención a usuarios y documentación técnica.
+Desarrollo aplicaciones web para inventario, pedidos y facturación con **C#, ASP.NET Core y SQL Server**. También trabajo en soporte de TI y construyo proyectos de análisis reproducible con **Python y SQL**.
+
+## Proyectos destacados
+
+### Distribuidora JJ
+
+Sistema web para gestionar inventario, pedidos, facturación, clientes y empleados, con tienda en línea y API REST. Incluye autenticación por roles, validaciones del servidor y pruebas con xUnit. **C# · ASP.NET Core MVC · SQL Server**
+
+[Explorar Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ)
+
+### Nexo Frío 2.0
+
+Simulación que compara formas de priorizar inspecciones de cadena de frío con un cupo diario fijo. Incluye un tablero que funciona sin conexión, un informe técnico en inglés con formato IEEE y 27 pruebas de Python verificadas en GitHub Actions. El caso y los datos son ficticios. **Python · SQLite · scikit-learn · JavaScript**
+
+[Repositorio](https://github.com/djimenezcr07/nexo-frio) · [Tablero para descargar](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html) · [Informe técnico](https://github.com/djimenezcr07/nexo-frio/blob/main/paper/nexo-frio.pdf) · [Pruebas](https://github.com/djimenezcr07/nexo-frio/actions)
 
 ## Experiencia
 | Organización | Aporte | Periodo |
@@ -19,16 +32,7 @@ Desarrollo aplicaciones web empresariales con C#, ASP.NET Core MVC y SQL Server 
 | **Distribuidora JJ** | Desarrollo full stack de una aplicación web empresarial con tienda en línea y gestión administrativa. | 2022–2023 |
 | **PMI Costa Rica Chapter** | Colaboración en soporte técnico, seguimiento de solicitudes y documentación. | 2025–actualidad |
 
-## Proyecto destacado · Distribuidora JJ
-Aplicación empresarial con comercio electrónico, inventario, pedidos, facturación y administración de clientes y empleados.
-
-**C# · ASP.NET Core MVC · API REST · SQL Server · HTML · CSS · JavaScript · Bootstrap**
-
-Autenticación por roles, validaciones del servidor, protección antiforgery y pruebas automatizadas con xUnit.
-
-[Explorar el proyecto →](https://github.com/djimenezcr07/Distribuidora-JJ)
-
-## Proyectos de portafolio
+## Otros proyectos de portafolio
 
 Proyectos que muestran cómo abordo problemas de análisis, automatización y desarrollo de software. Cada repositorio documenta su alcance y sus limitaciones.
 
@@ -56,6 +60,3 @@ Proyectos que muestran cómo abordo problemas de análisis, automatización y de
 - Introduction to Networks · Cisco Networking Academy · 2023
 - Switching, Routing, and Wireless Essentials · Cisco Networking Academy · 2024
 - Administración de sitios y desarrollo de temas · Learn WordPress · 2026
-
----
-**Aprendizaje continuo · Resolución de problemas · Trabajo en equipo**
