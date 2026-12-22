@@ -1,72 +1,67 @@
-![Danny Jiménez Palma · Software y análisis de datos · C#, ASP.NET Core, SQL y Python](assets/portada-danny-v2.png)
+# Danny Jiménez Palma
 
-<p align="center">
-  <a href="#proyectos-destacados"><strong>Proyectos</strong></a> ·
-  <a href="#experiencia">Experiencia</a> ·
-  <a href="https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/">LinkedIn</a> ·
-  <a href="mailto:djimenezcr07@gmail.com">Contacto</a>
-</p>
+![Portada de Danny Jiménez Palma: software y análisis de datos](assets/portada-danny-perfil.webp)
 
-Desarrollo aplicaciones web para inventario, pedidos y facturación con **C#, ASP.NET Core y SQL Server**. También trabajo en soporte de TI y construyo proyectos de análisis reproducible con **Python y SQL**.
+**Desarrollo web · Soporte de TI · Análisis de datos**
+
+Heredia, Costa Rica · [LinkedIn](https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/) · [Proyectos](#proyectos-destacados) · [Contacto](mailto:djimenezcr07@gmail.com)
+
+Desarrollo aplicaciones para inventario, pedidos y facturación con **C#, ASP.NET Core y SQL Server**. También construyo análisis reproducibles con **Python y SQL** y doy seguimiento a incidencias y requerimientos de usuarios.
+
+![C# y .NET](assets/badge-dotnet.svg) ![SQL Server](assets/badge-sql.svg) ![Python](assets/badge-python.svg) ![Git y xUnit](assets/badge-git.svg)
 
 ## Proyectos destacados
 
-### Distribuidora JJ
+### Distribuidora JJ · Desarrollo web
 
+Aplicación con tienda en línea y API REST para conectar **inventario, pedidos y facturación**. La solución incluye acceso por roles, validaciones del servidor y pruebas automatizadas con xUnit.
 
-`C#` · `ASP.NET Core MVC` · `SQL Server` · `xUnit`
+[Explorar el repositorio →](https://github.com/djimenezcr07/Distribuidora-JJ)
 
-Sistema web para gestionar inventario, pedidos, facturación, clientes y empleados, con tienda en línea y API REST. Incluye autenticación por roles, validaciones del servidor y pruebas automatizadas.
+### Nexo Frío 2.0 · Análisis de datos
 
-[Explorar Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ)
+¿Qué lotes conviene inspeccionar primero cuando el equipo tiene un cupo fijo? Esta simulación compara una regla térmica con una estrategia que prioriza lotes por riesgo y costo. En el escenario de estrés, **identificó 496 lotes que luego se rechazaron frente a 328** con la regla térmica, con las mismas **948 inspecciones**. Son resultados simulados, no resultados de una operación real.
 
-### Nexo Frío 2.0
+![Gráfico de barras: regla térmica, 328 lotes rechazados detectados; priorización por riesgo y costo, 496. En ambos casos se hicieron 948 inspecciones simuladas.](assets/nexo-frio-resultado.svg)
 
-
-`Python` · `SQLite` · `scikit-learn` · `JavaScript`
-
-Simulación que compara formas de priorizar inspecciones de cadena de frío con un cupo diario fijo. Incluye un tablero que funciona sin conexión, un informe técnico en inglés con formato IEEE y 27 pruebas de Python verificadas en GitHub Actions. El caso y los datos son ficticios.
-
-[![Captura del tablero de Nexo Frío con el escenario base simulado](assets/nexo-frio-tablero.png)](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html)
-
-[Repositorio](https://github.com/djimenezcr07/nexo-frio) · [Tablero para descargar](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html) · [Informe técnico](https://github.com/djimenezcr07/nexo-frio/blob/main/paper/nexo-frio.pdf) · [Pruebas](https://github.com/djimenezcr07/nexo-frio/actions)
-
-## Experiencia
-| Organización | Aporte | Periodo |
-| --- | --- | --- |
-| **On The Rush** | Desarrollo de soluciones, soporte de TI, gestión de incidencias y requerimientos. | 2024–actualidad |
-| **Distribuidora JJ** | Desarrollo full stack de una aplicación web empresarial con tienda en línea y gestión administrativa. | 2022–2023 |
-| **PMI Costa Rica Chapter** | Colaboración en soporte técnico, seguimiento de solicitudes y documentación. | 2025–actualidad |
-
-## Otros proyectos de portafolio
+[Ver el repositorio →](https://github.com/djimenezcr07/nexo-frio) · [Tablero HTML](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html) · [Informe IEEE (inglés)](https://github.com/djimenezcr07/nexo-frio/blob/main/paper/nexo-frio.pdf) · [Pruebas CI](https://github.com/djimenezcr07/nexo-frio/actions)
 
 <details>
-<summary>Ver los proyectos de análisis, automatización y software</summary>
+<summary>Ver captura del tablero</summary>
 
-
-| Proyecto | Descripción | Tecnologías |
-| --- | --- | --- |
-| [**GT7 Pitwall**](https://github.com/djimenezcr07/GT7-Pitwall) | Guía independiente de ajustes para Gran Turismo 7, con referencias por vehículo y circuito y asistente local opcional. | TypeScript · React · Python · FastAPI |
-| [**DataVision AI**](https://github.com/djimenezcr07/DataVision-AI) | Exploración y preparación de datos tabulares, consultas y detección de anomalías. | Python · Streamlit · DuckDB · scikit-learn |
-| [**FleetPredict AI**](https://github.com/djimenezcr07/FleetPredict-AI) | Gestión de vehículos, costos y alertas de mantenimiento, con una estimación experimental. | C# · ASP.NET Core · SQL Server · Python |
-| [**VisionInspect**](https://github.com/djimenezcr07/VisionInspect) | Inspección visual de piezas sintéticas con detección de regiones sospechosas. | C++ · OpenCV · Python · Flask |
-| [**DocuMind AI**](https://github.com/djimenezcr07/DocuMind-AI) | Biblioteca documental con búsqueda semántica y evidencia recuperada. | React · ASP.NET Core · Python · PostgreSQL |
-| [**NetGuard AI**](https://github.com/djimenezcr07/NetGuard-AI) | Análisis defensivo de registros de red con reglas y anomalías explicables. | Python · FastAPI · SQLite · scikit-learn |
-| [**FinSense AI**](https://github.com/djimenezcr07/FinSense-AI) | Prototipo de análisis financiero y pronóstico de gastos con datos sintéticos; en desarrollo. | C# · ASP.NET Core · SQL Server · ML.NET |
+![Captura del tablero de Nexo Frío 2.0 con el escenario base simulado](assets/nexo-frio-tablero.png)
 
 </details>
 
+## Experiencia y formación
+
+- **On The Rush (oct. 2025–actualidad):** soporte a usuarios, seguimiento de incidencias y coordinación de requerimientos.
+- **PMI Costa Rica Chapter (2025–actualidad):** colaboración en soporte técnico y documentación.
+- **Universidad Fidélitas:** último curso de Ingeniería en Sistemas de Computación. Graduación prevista para junio de 2027.
+
+![Scrum Fundamentals](assets/badge-scrum.svg) ![Cisco Networking Academy](assets/badge-cisco.svg) ![Learn WordPress](assets/badge-wp.svg)
+
+**Certificación:** Scrum Fundamentals Certified (SCRUMstudy, 2023).
+
+**Cursos:** Introduction to Networks (2023) y Switching, Routing, and Wireless Essentials (2024), Cisco Networking Academy; administración de sitios y desarrollo de temas (Learn WordPress, 2026).
+
 ## Tecnologías y herramientas
-- **Backend y datos:** C#, ASP.NET Core, Python, FastAPI, SQL Server, PostgreSQL y SQLite.
-- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React y Bootstrap.
-- **Análisis y aprendizaje automático:** Python, scikit-learn, ML.NET y OpenCV.
-- **Calidad y entrega:** Git, xUnit, CI/CD, Azure DevOps Pipelines y Azure.
-- **Soporte y CMS:** gestión de incidencias, documentación técnica y WordPress.
 
-## Formación
-**Bachillerato en Ingeniería en Sistemas de Computación**, Universidad Fidélitas · 2021–actualidad. Práctica profesional prevista para 2027.
+- **Backend y datos:** C#, ASP.NET Core, SQL Server, Python y SQLite.
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap y React básico.
+- **Soporte:** documentación técnica, incidencias, redes y WordPress.
+- **Calidad y entrega:** Git, xUnit, CI/CD, GitHub Actions, Azure DevOps y Azure.
+- **Análisis:** Python, SQL, visualización y modelos experimentales.
 
-- Scrum Fundamentals Certified · SCRUMstudy · 2023
-- Introduction to Networks · Cisco Networking Academy · 2023
-- Switching, Routing, and Wireless Essentials · Cisco Networking Academy · 2024
-- Administración de sitios y desarrollo de temas · Learn WordPress · 2026
+<details>
+<summary>Más proyectos del portafolio</summary>
+
+- [DataVision AI](https://github.com/djimenezcr07/DataVision-AI) · Exploración y análisis de datos con Python, Streamlit y DuckDB.
+- [DocuMind AI](https://github.com/djimenezcr07/DocuMind-AI) · Búsqueda documental con ASP.NET Core, React y PostgreSQL.
+- [FleetPredict AI](https://github.com/djimenezcr07/FleetPredict-AI) · Control de vehículos y alertas de mantenimiento.
+- [VisionInspect](https://github.com/djimenezcr07/VisionInspect) · Inspección visual de piezas sintéticas con OpenCV.
+- [GT7 Pitwall](https://github.com/djimenezcr07/GT7-Pitwall) · Guía independiente de ajustes de vehículos y circuitos.
+- [NetGuard AI](https://github.com/djimenezcr07/NetGuard-AI) · Análisis defensivo de registros de red.
+- [FinSense AI](https://github.com/djimenezcr07/FinSense-AI) · Prototipo de análisis financiero con datos sintéticos.
+
+</details>
