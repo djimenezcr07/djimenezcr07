@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="258" viewBox="0 0 640 258" role="img" aria-labelledby="title desc">
+<title id="title">Nexo Frío 2.0: escenario de estrés simulado</title>
+<desc id="desc">328 lotes rechazados detectados por regla térmica y 496 por priorización por riesgo y costo. Cada estrategia realizó 948 inspecciones simuladas.</desc>
+<rect x="1" y="1" width="638" height="256" rx="18" fill="#101b2d" stroke="#354761" stroke-width="2"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="36" font-size="17" font-weight="700" fill="#79e0ea">NEXO FRÍO 2.0 · SIMULACIÓN</text>
+<text x="28" y="68" font-size="25" font-weight="700" fill="#f2f6ff">Lotes rechazados detectados</text>
+<text x="28" y="95" font-size="17" fill="#c6d6e9">Escenario de estrés · 948 inspecciones por estrategia</text>
+<text x="28" y="131" font-size="17" fill="#f2f6ff">Regla térmica</text>
+<rect x="28" y="141" width="328" height="26" rx="5" fill="#8da9c4"/>
+<text x="369" y="162" font-size="21" font-weight="700" fill="#f2f6ff">328</text>
+<text x="28" y="196" font-size="17" fill="#f2f6ff">Priorización por riesgo y costo</text>
+<rect x="28" y="206" width="496" height="26" rx="5" fill="#68d9cc"/>
+<text x="537" y="227" font-size="21" font-weight="700" fill="#f2f6ff">496</text>
+</g></svg>
