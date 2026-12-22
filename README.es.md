@@ -1,0 +1,66 @@
+![Danny Jiménez Palma · Ingeniería de software Full Stack + IA · Heredia, Costa Rica](assets/heredia-es.svg)
+
+[English](README.md) · [LinkedIn](https://www.linkedin.com/in/danny-jim%C3%A9nez-palma-089646312/) · [Correo](mailto:djimenezcr07@gmail.com)
+
+Desarrollo software para decisiones del día a día. Mis proyectos muestran cómo registrar un pedido en SQL, elegir lotes para inspección y contrastar los resultados de una investigación con sus fuentes.
+
+## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Investigación web
+
+Busca un tema en inglés o español, abre los artículos y guarda un resultado en tu navegador. La vista previa usa Wikipedia. El servicio FastAPI para síntesis con IA e historial privado está pendiente de conexión con los proveedores.
+
+[![Nexus AI · Vista previa](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
+
+**React · TypeScript · FastAPI · PostgreSQL** &nbsp; [Probar la vista previa ↗](https://djimenezcr07.github.io/nexus-ai/) · [Código](https://github.com/djimenezcr07/nexus-ai)
+
+## [Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ) · Comercio electrónico
+
+¿Qué ocurre si alguien confirma dos veces un pedido? Sigue un intento de compra desde el formulario MVC hasta SQL Server y revisa las pruebas de reintentos y titularidad de sesión.
+
+**C# · ASP.NET Core · SQL Server · xUnit** &nbsp; [Ver el recorrido →](https://github.com/djimenezcr07/Distribuidora-JJ/blob/main/README.es.md)
+
+## [Nexo Frío 2.0](https://github.com/djimenezcr07/nexo-frio) · Análisis de decisiones
+
+Con 12 inspecciones diarias, ¿qué lotes conviene revisar primero? En un cambio operativo simulado, el modelo detectó **496 lotes rechazados** frente a **328** de la regla base. Cada estrategia realizó 948 inspecciones.
+
+**Python · SQLite · scikit-learn** &nbsp; [Tablero](https://github.com/djimenezcr07/nexo-frio/blob/main/web/index.html) · [Informe IEEE](https://github.com/djimenezcr07/nexo-frio/blob/main/paper/nexo-frio.pdf) · [CI](https://github.com/djimenezcr07/nexo-frio/actions)
+
+<details>
+<summary>Ver resultados simulados</summary>
+
+![Nexo Frío](assets/nexo-frio-resultado.svg)
+![Nexo Frío 2.0](assets/nexo-frio-tablero.png)
+
+</details>
+
+## Experiencia y formación
+
+- **On The Rush (oct. 2025–actualidad):** soporte a usuarios, seguimiento de incidencias y coordinación de requerimientos.
+- **PMI Costa Rica Chapter (2025–actualidad):** colaboración en soporte técnico y documentación.
+- **Universidad Fidélitas:** último curso de Ingeniería en Sistemas de Computación. Graduación prevista para junio de 2027.
+
+![Scrum Fundamentals](assets/badge-scrum.svg) ![Cisco Networking Academy](assets/badge-cisco.svg) ![Learn WordPress](assets/badge-wp.svg)
+
+**Certificación:** Scrum Fundamentals Certified (SCRUMstudy, 2023).
+
+**Cursos:** Introduction to Networks (2023) y Switching, Routing, and Wireless Essentials (2024), Cisco Networking Academy; administración de sitios y desarrollo de temas (Learn WordPress, 2026).
+
+## Tecnologías y herramientas
+
+- **Backend y datos:** C#, ASP.NET Core, SQL Server, Python y SQLite.
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap y React básico.
+- **Soporte:** documentación técnica, incidencias, redes y WordPress.
+- **Calidad y entrega:** Git, xUnit, CI/CD, GitHub Actions, Azure DevOps y Azure.
+- **Análisis:** Python, SQL, visualización y modelos experimentales.
+
+<details>
+<summary>Más proyectos del portafolio</summary>
+
+- [DataVision AI](https://github.com/djimenezcr07/DataVision-AI) · Exploración y análisis de datos con Python, Streamlit y DuckDB.
+- [DocuMind AI](https://github.com/djimenezcr07/DocuMind-AI) · Búsqueda documental con ASP.NET Core, React y PostgreSQL.
+- [FleetPredict AI](https://github.com/djimenezcr07/FleetPredict-AI) · Control de vehículos y alertas de mantenimiento.
+- [VisionInspect](https://github.com/djimenezcr07/VisionInspect) · Inspección visual de piezas sintéticas con OpenCV.
+- [GT7 Pitwall](https://github.com/djimenezcr07/GT7-Pitwall) · Guía independiente de ajustes de vehículos y circuitos.
+- [NetGuard AI](https://github.com/djimenezcr07/NetGuard-AI) · Análisis defensivo de registros de red.
+- [FinSense AI](https://github.com/djimenezcr07/FinSense-AI) · Prototipo de análisis financiero con datos sintéticos.
+
+</details>
