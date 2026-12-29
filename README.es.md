@@ -6,9 +6,9 @@ Desarrollo software para decisiones del día a día. Mis proyectos muestran cóm
 
 ## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Investigación web
 
-Busca un tema en inglés o español, abre los artículos y guarda un resultado en tu navegador. La vista previa usa Wikipedia. El servicio FastAPI para síntesis con IA e historial privado está pendiente de conexión con los proveedores.
+Busca en Wikipedia en inglés o español. TextRank encuentra pasajes relevantes y Qwen 2.5 selecciona una cita en tu dispositivo. Guarda informes en el navegador o sincronízalos con Supabase al iniciar sesión.
 
-[![Nexus AI · Vista previa](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
+[![Nexus AI · Demo](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
 
 **React · TypeScript · FastAPI · PostgreSQL** &nbsp; [Probar la vista previa ↗](https://djimenezcr07.github.io/nexus-ai/) · [Código](https://github.com/djimenezcr07/nexus-ai)
 

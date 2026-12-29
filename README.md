@@ -6,9 +6,9 @@ I build software for decisions people make at work. My projects follow an order 
 
 ## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Research workspace
 
-Try a topic in English or Spanish, open the articles and save a result in your browser. The public preview uses Wikipedia. The FastAPI service for AI synthesis and private history is awaiting provider setup.
+Search Wikipedia in English or Spanish. TextRank finds relevant passages and Qwen 2.5 selects evidence on your device. Save reports locally or sync selected reports with Supabase after sign-in.
 
-[![Nexus AI · Public preview](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
+[![Nexus AI · Demo](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
 
 **React · TypeScript · FastAPI · PostgreSQL** &nbsp; [Try the preview ↗](https://djimenezcr07.github.io/nexus-ai/) · [Code](https://github.com/djimenezcr07/nexus-ai)
 
