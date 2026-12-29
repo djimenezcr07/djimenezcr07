@@ -4,6 +4,14 @@
 
 Desarrollo software para decisiones del día a día. Mis proyectos muestran cómo registrar un pedido en SQL, elegir lotes para inspección y contrastar los resultados de una investigación con sus fuentes.
 
+## [RelayOps](https://github.com/djimenezcr07/relayops) · Sistema multiagente para soporte TI
+
+Cuatro agentes clasifican una incidencia, evalúan el impacto y revisan un plan de atención. Sigue las decisiones en el mapa interactivo o ejecuta los cinco servicios con Docker Compose.
+
+[![RelayOps · Consola de incidencias](assets/relayops.webp)](https://djimenezcr07.github.io/relayops/)
+
+**Python · FastAPI · Docker Compose · React** &nbsp; [Probar RelayOps ↗](https://djimenezcr07.github.io/relayops/) · [Código](https://github.com/djimenezcr07/relayops)
+
 ## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Investigación web
 
 Busca en Wikipedia en inglés o español. TextRank encuentra pasajes relevantes y MiniLM selecciona una cita en tu dispositivo. Guarda informes en el navegador o sincronízalos con Supabase al iniciar sesión.

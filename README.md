@@ -4,6 +4,14 @@
 
 I build software for decisions people make at work. My projects follow an order through a SQL transaction, rank shipments for inspection and connect research findings to their sources.
 
+## [RelayOps](https://github.com/djimenezcr07/relayops) · Multi-agent IT service desk
+
+Four agents classify IT incidents, assess impact and review a response plan. Follow their decisions on the interactive map or run all five services with Docker Compose.
+
+[![RelayOps · Incident console](assets/relayops.webp)](https://djimenezcr07.github.io/relayops/)
+
+**Python · FastAPI · Docker Compose · React** &nbsp; [Try RelayOps ↗](https://djimenezcr07.github.io/relayops/) · [Code](https://github.com/djimenezcr07/relayops)
+
 ## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Research workspace
 
 Search Wikipedia in English or Spanish. TextRank finds relevant passages and MiniLM selects evidence on your device. Save reports locally or sync selected reports with Supabase after sign-in.
