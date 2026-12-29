@@ -26,6 +26,14 @@ What happens when someone confirms the same order twice? Follow a checkout attem
 
 **C# · ASP.NET Core · SQL Server · xUnit** &nbsp; [Follow an order →](https://github.com/djimenezcr07/Distribuidora-JJ/blob/main/README.md)
 
+## [BookMetrics](https://github.com/djimenezcr07/bookmetrics) · Interactive data analysis
+
+Jeff Kinney made Amazon’s annual Top 50 twelve times with twelve titles. Gary Chapman made it eleven times with three. Compare their histories, filter 550 list entries and export a custom report.
+
+[![BookMetrics · Amazon bestsellers from 2009 to 2019](assets/bookmetrics.webp)](https://djimenezcr07.github.io/bookmetrics/)
+
+**Python · pandas · SQLite · React · ECharts** &nbsp; [Open dashboard ↗](https://djimenezcr07.github.io/bookmetrics/) · [Notebook](https://github.com/djimenezcr07/bookmetrics/blob/main/analysis/BookMetrics.ipynb) · [Code](https://github.com/djimenezcr07/bookmetrics)
+
 ## [Nexo Frío 2.0](https://github.com/djimenezcr07/nexo-frio) · Decision modelling
 
 With 12 inspections a day, which lots should a team check first? In a simulated operational shift, the model detected **496 rejected lots** compared with **328** for the baseline, each with 948 inspections.

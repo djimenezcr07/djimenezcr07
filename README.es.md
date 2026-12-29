@@ -26,6 +26,14 @@ Explora una discografía y compara los lanzamientos de dos artistas en una misma
 
 **C# · ASP.NET Core · SQL Server · xUnit** &nbsp; [Ver el recorrido →](https://github.com/djimenezcr07/Distribuidora-JJ/blob/main/README.es.md)
 
+## [BookMetrics](https://github.com/djimenezcr07/bookmetrics) · Análisis interactivo de datos
+
+Jeff Kinney apareció 12 veces en el Top 50 anual de Amazon con 12 títulos. Gary Chapman apareció 11 veces con tres. Compara sus trayectorias, filtra las 550 apariciones y exporta un informe personalizado.
+
+[![BookMetrics · Los más vendidos de Amazon de 2009 a 2019](assets/bookmetrics.webp)](https://djimenezcr07.github.io/bookmetrics/)
+
+**Python · pandas · SQLite · React · ECharts** &nbsp; [Abrir dashboard ↗](https://djimenezcr07.github.io/bookmetrics/) · [Cuaderno](https://github.com/djimenezcr07/bookmetrics/blob/main/analysis/BookMetrics.ipynb) · [Código](https://github.com/djimenezcr07/bookmetrics)
+
 ## [Nexo Frío 2.0](https://github.com/djimenezcr07/nexo-frio) · Análisis de decisiones
 
 Con 12 inspecciones diarias, ¿qué lotes conviene revisar primero? En un cambio operativo simulado, el modelo detectó **496 lotes rechazados** frente a **328** de la regla base. Cada estrategia realizó 948 inspecciones.
