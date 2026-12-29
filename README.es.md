@@ -12,6 +12,14 @@ Busca en Wikipedia en inglés o español. TextRank encuentra pasajes relevantes 
 
 **React · TypeScript · FastAPI · PostgreSQL** &nbsp; [Probar la vista previa ↗](https://djimenezcr07.github.io/nexus-ai/) · [Código](https://github.com/djimenezcr07/nexus-ai)
 
+## [Fauna CR](https://github.com/djimenezcr07/fauna-cr) · Visión por computadora
+
+Compara las predicciones de ResNet-50 con cinco fotos de referencia o prueba una foto propia en tu dispositivo. La versión local incluye una API en Python y un historial de análisis en SQLite.
+
+[![Fauna CR · Identificación de fauna](assets/fauna.webp)](https://djimenezcr07.github.io/fauna-cr/)
+
+**React · ONNX Runtime · FastAPI · SQLite** &nbsp; [Probar Fauna CR ↗](https://djimenezcr07.github.io/fauna-cr/) · [Código](https://github.com/djimenezcr07/fauna-cr)
+
 ## [SoundAtlas](https://github.com/djimenezcr07/soundatlas) · Exploración musical
 
 Explora una discografía y compara los lanzamientos de dos artistas en una misma escala. Prueba con Coldplay y The Weeknd, filtra por año y guarda un álbum en tu navegador.
