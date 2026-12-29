@@ -6,7 +6,7 @@ Desarrollo software para decisiones del día a día. Mis proyectos muestran cóm
 
 ## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Investigación web
 
-Busca en Wikipedia en inglés o español. TextRank encuentra pasajes relevantes y Qwen 2.5 selecciona una cita en tu dispositivo. Guarda informes en el navegador o sincronízalos con Supabase al iniciar sesión.
+Busca en Wikipedia en inglés o español. TextRank encuentra pasajes relevantes y MiniLM selecciona una cita en tu dispositivo. Guarda informes en el navegador o sincronízalos con Supabase al iniciar sesión.
 
 [![Nexus AI · Demo](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
 

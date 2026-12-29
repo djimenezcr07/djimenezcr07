@@ -6,7 +6,7 @@ I build software for decisions people make at work. My projects follow an order 
 
 ## [Nexus AI](https://github.com/djimenezcr07/nexus-ai) · Research workspace
 
-Search Wikipedia in English or Spanish. TextRank finds relevant passages and Qwen 2.5 selects evidence on your device. Save reports locally or sync selected reports with Supabase after sign-in.
+Search Wikipedia in English or Spanish. TextRank finds relevant passages and MiniLM selects evidence on your device. Save reports locally or sync selected reports with Supabase after sign-in.
 
 [![Nexus AI · Demo](assets/nexus.png)](https://djimenezcr07.github.io/nexus-ai/)
 
