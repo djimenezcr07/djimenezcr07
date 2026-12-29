@@ -12,6 +12,14 @@ Busca un tema en inglés o español, abre los artículos y guarda un resultado e
 
 **React · TypeScript · FastAPI · PostgreSQL** &nbsp; [Probar la vista previa ↗](https://djimenezcr07.github.io/nexus-ai/) · [Código](https://github.com/djimenezcr07/nexus-ai)
 
+## [SoundAtlas](https://github.com/djimenezcr07/soundatlas) · Exploración musical
+
+Explora una discografía y compara los lanzamientos de dos artistas en una misma escala. Prueba con Coldplay y The Weeknd, filtra por año y guarda un álbum en tu navegador.
+
+[![SoundAtlas · Explorar](assets/soundatlas.webp)](https://djimenezcr07.github.io/soundatlas/)
+
+**React · TypeScript · API de Deezer** &nbsp; [Explorar SoundAtlas ↗](https://djimenezcr07.github.io/soundatlas/) · [Código](https://github.com/djimenezcr07/soundatlas)
+
 ## [Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ) · Comercio electrónico
 
 ¿Qué ocurre si alguien confirma dos veces un pedido? Sigue un intento de compra desde el formulario MVC hasta SQL Server y revisa las pruebas de reintentos y titularidad de sesión.

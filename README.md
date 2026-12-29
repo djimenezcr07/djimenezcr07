@@ -12,6 +12,14 @@ Try a topic in English or Spanish, open the articles and save a result in your b
 
 **React · TypeScript · FastAPI · PostgreSQL** &nbsp; [Try the preview ↗](https://djimenezcr07.github.io/nexus-ai/) · [Code](https://github.com/djimenezcr07/nexus-ai)
 
+## [SoundAtlas](https://github.com/djimenezcr07/soundatlas) · Music discovery
+
+Explore an artist's discography and compare two release timelines on the same scale. Try Coldplay and The Weeknd, filter by year and save an album to your browser.
+
+[![SoundAtlas · Discover](assets/soundatlas.webp)](https://djimenezcr07.github.io/soundatlas/)
+
+**React · TypeScript · Deezer API** &nbsp; [Explore SoundAtlas ↗](https://djimenezcr07.github.io/soundatlas/) · [Code](https://github.com/djimenezcr07/soundatlas)
+
 ## [Distribuidora JJ](https://github.com/djimenezcr07/Distribuidora-JJ) · Commerce
 
 What happens when someone confirms the same order twice? Follow a checkout attempt from an MVC form to SQL Server and inspect the tests for retries and session ownership.
