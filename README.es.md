@@ -4,6 +4,14 @@
 
 Desarrollo software para decisiones del día a día. Mis proyectos muestran cómo registrar un pedido en SQL, elegir lotes para inspección y contrastar los resultados de una investigación con sus fuentes.
 
+## [Lumen Search](https://github.com/djimenezcr07/lumen-search) · Buscador para desarrollo de software
+
+Describí una tarea en español o inglés para encontrar herramientas. El mismo motor Python funciona en el navegador y la terminal. Compará coincidencias, personalizá el orden con tus guardados o explorá repositorios de GitHub en vivo.
+
+[![Lumen Search · Buscador bilingüe](assets/lumen-search.webp)](https://djimenezcr07.github.io/lumen-search/)
+
+**Python · BM25 · Naive Bayes · Pyodide** &nbsp; [Probar Lumen ↗](https://djimenezcr07.github.io/lumen-search/) · [Código](https://github.com/djimenezcr07/lumen-search)
+
 ## [Quetzal Echo](https://github.com/djimenezcr07/quetzal-echo) · Mod para Minecraft Java
 
 Una pluma que podés fabricar recuerda tu punto de despegue durante 12 segundos. El servidor Fabric valida el destino de cada jugador. Probá la mecánica en un desafío 3D independiente inspirado en los bosques nubosos de Costa Rica.

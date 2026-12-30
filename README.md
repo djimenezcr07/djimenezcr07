@@ -4,6 +4,14 @@
 
 I build software for decisions people make at work. My projects follow an order through a SQL transaction, rank shipments for inspection and connect research findings to their sources.
 
+## [Lumen Search](https://github.com/djimenezcr07/lumen-search) · Developer search engine
+
+Find a tool by describing the task in English or Spanish. The same Python engine runs in the browser and terminal. Compare matches, personalize the ranking with bookmarks or explore live GitHub repositories.
+
+[![Lumen Search · Bilingual developer search](assets/lumen-search.webp)](https://djimenezcr07.github.io/lumen-search/)
+
+**Python · BM25 · Naive Bayes · Pyodide** &nbsp; [Try Lumen ↗](https://djimenezcr07.github.io/lumen-search/) · [Code](https://github.com/djimenezcr07/lumen-search)
+
 ## [Quetzal Echo](https://github.com/djimenezcr07/quetzal-echo) · Minecraft Java mod
 
 A craftable feather remembers your takeoff point for 12 seconds. The Fabric server checks each player's return path. Try the mechanic in a standalone 3D island challenge inspired by Costa Rica’s cloud forests.
