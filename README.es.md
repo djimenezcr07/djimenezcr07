@@ -4,6 +4,14 @@
 
 Desarrollo software para decisiones del día a día. Mis proyectos muestran cómo registrar un pedido en SQL, elegir lotes para inspección y contrastar los resultados de una investigación con sus fuentes.
 
+## [Quetzal Echo](https://github.com/djimenezcr07/quetzal-echo) · Mod para Minecraft Java
+
+Una pluma que podés fabricar recuerda tu punto de despegue durante 12 segundos. El servidor Fabric valida el destino de cada jugador. Probá la mecánica en un desafío 3D independiente inspirado en los bosques nubosos de Costa Rica.
+
+[![Quetzal Echo · Islas del ocaso](assets/quetzal-echo.webp)](https://djimenezcr07.github.io/quetzal-echo/)
+
+**Java 21 · Fabric · Three.js** &nbsp; [Jugar en línea ↗](https://djimenezcr07.github.io/quetzal-echo/) · [Descargar mod](https://github.com/djimenezcr07/quetzal-echo/releases/latest)
+
 ## [RelayOps](https://github.com/djimenezcr07/relayops) · Sistema multiagente para soporte TI
 
 Cuatro agentes clasifican una incidencia, evalúan el impacto y revisan un plan de atención. Sigue las decisiones en el mapa interactivo o ejecuta los cinco servicios con Docker Compose.

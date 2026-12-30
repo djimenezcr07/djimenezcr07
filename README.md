@@ -4,6 +4,14 @@
 
 I build software for decisions people make at work. My projects follow an order through a SQL transaction, rank shipments for inspection and connect research findings to their sources.
 
+## [Quetzal Echo](https://github.com/djimenezcr07/quetzal-echo) · Minecraft Java mod
+
+A craftable feather remembers your takeoff point for 12 seconds. The Fabric server checks each player's return path. Try the mechanic in a standalone 3D island challenge inspired by Costa Rica’s cloud forests.
+
+[![Quetzal Echo · Sunset Isles](assets/quetzal-echo.webp)](https://djimenezcr07.github.io/quetzal-echo/)
+
+**Java 21 · Fabric · Three.js** &nbsp; [Play online ↗](https://djimenezcr07.github.io/quetzal-echo/) · [Download mod](https://github.com/djimenezcr07/quetzal-echo/releases/latest)
+
 ## [RelayOps](https://github.com/djimenezcr07/relayops) · Multi-agent IT service desk
 
 Four agents classify IT incidents, assess impact and review a response plan. Follow their decisions on the interactive map or run all five services with Docker Compose.
