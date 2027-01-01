@@ -4,6 +4,14 @@
 
 I build software for decisions people make at work. My projects follow an order through a SQL transaction, rank shipments for inspection and connect research findings to their sources.
 
+## [Finora](https://github.com/djimenezcr07/finora) · Personal finance dashboard
+
+Track a month of spending in Costa Rican colones, compare category budgets and inspect a Python forecast with its historical error. Try the sample ledger or sign in for a private workspace.
+
+[![Finora · Monthly dashboard](assets/finora.webp)](https://djimenezcr07.github.io/finora/)
+
+**Next.js · Python · PostgreSQL · Supabase** &nbsp; [Try Finora ↗](https://djimenezcr07.github.io/finora/) · [Code](https://github.com/djimenezcr07/finora)
+
 ## [Lumen Search](https://github.com/djimenezcr07/lumen-search) · Developer search engine
 
 Find a tool by describing the task in English or Spanish. The same Python engine runs in the browser and terminal. Compare matches, personalize the ranking with bookmarks or explore live GitHub repositories.

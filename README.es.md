@@ -4,6 +4,14 @@
 
 Desarrollo software para decisiones del día a día. Mis proyectos muestran cómo registrar un pedido en SQL, elegir lotes para inspección y contrastar los resultados de una investigación con sus fuentes.
 
+## [Finora](https://github.com/djimenezcr07/finora) · Finanzas personales
+
+Revisá gastos en colones, compará presupuestos por categoría y explorá una proyección en Python con su error histórico. Probá los datos de ejemplo o iniciá sesión para llevar tu propio registro.
+
+[![Finora · Resumen mensual](assets/finora.webp)](https://djimenezcr07.github.io/finora/)
+
+**Next.js · Python · PostgreSQL · Supabase** &nbsp; [Probar Finora ↗](https://djimenezcr07.github.io/finora/) · [Código](https://github.com/djimenezcr07/finora)
+
 ## [Lumen Search](https://github.com/djimenezcr07/lumen-search) · Buscador para desarrollo de software
 
 Describí una tarea en español o inglés para encontrar herramientas. El mismo motor Python funciona en el navegador y la terminal. Compará coincidencias, personalizá el orden con tus guardados o explorá repositorios de GitHub en vivo.
